@@ -6,12 +6,12 @@
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
-      "server": "232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com",
+      "server": "3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com",
       "server_port": 443,
-      "password": "adbd0a82-3336-11ed-bd7c-f23c913c8d2b",
+      "password": "9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9",
       "tls": {
         "enabled": true,
-        "server_name": "232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com",
+        "server_name": "3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com",
         "insecure": true
       }
     },

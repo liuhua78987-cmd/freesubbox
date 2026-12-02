@@ -4,56 +4,62 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
-  server: 172.64.88.98
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  server: 12.217.32.106
+  port: 443
+  udp: true
+  type: trojan
+  password: 5DBEA857D0AAD6AF2D056DC38500E67E
+  sni: a7x2a06a22.boredgamings.xyz
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  server: 3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9
+  sni: 3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe
+  server: 188.114.97.1
   port: 443
   udp: true
   type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
   tls: true
-  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  servername: orc.a56.me
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
+    path: /cdnws
     headers:
-      Host: 1v5vp5jsq611a5dsm.pages.dev
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com
+      Host: orc.a56.me
+- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
+  server: a54ge.df6h451rh.xin
   port: 443
   udp: true
-  type: hysteria2
-  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  sni: 232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - xiaohe
-  server: 130.94.95.126
-  port: 443
-  udp: true
-  type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-  tls: true
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

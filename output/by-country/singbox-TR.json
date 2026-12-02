@@ -5,25 +5,25 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
-      "server": "45.144.164.241",
-      "server_port": 1081,
+      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
+      "server": "64.49.13.137",
+      "server_port": 1080,
       "method": "chacha20-ietf-poly1305",
-      "password": "ilo6o4xrzbcphakg"
+      "password": "CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
