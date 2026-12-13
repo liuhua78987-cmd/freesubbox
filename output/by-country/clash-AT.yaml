@@ -29,31 +29,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 04 - xiaohe
-  server: 67.159.17.57
-  port: 443
-  udp: true
-  type: vless
-  uuid: 13e7cd2e-bffd-417e-a517-f843520ee675
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s
-  servername: at01.importmsk.org
-  client-fingerprint: firefox
-- name: 🇦🇹 奥地利 (Austria) 05 - xiaohe
-  server: api.mediaroshcha.cc
-  port: 443
-  udp: true
-  type: vless
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  servername: api.donaupfad.top
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,8 +37,6 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01 - xiaohe
   - 🇦🇹 奥地利 (Austria) 02 - xiaohe
   - 🇦🇹 奥地利 (Austria) 03 - xiaohe
-  - 🇦🇹 奥地利 (Austria) 04 - xiaohe
-  - 🇦🇹 奥地利 (Austria) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,7 +45,5 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01 - xiaohe
   - 🇦🇹 奥地利 (Austria) 02 - xiaohe
   - 🇦🇹 奥地利 (Austria) 03 - xiaohe
-  - 🇦🇹 奥地利 (Austria) 04 - xiaohe
-  - 🇦🇹 奥地利 (Austria) 05 - xiaohe
 rules:
 - MATCH,PROXIES
