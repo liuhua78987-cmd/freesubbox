@@ -6,64 +6,37 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
   server: 217.30.10.44
-  port: 9006
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 217.30.10.44
   port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
   server: 217.30.10.44
   port: 9063
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: aQqJbtwFGcCCaeL3
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 144.31.171.12
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
+  server: 189.74.116.23
   port: 443
   udp: true
   type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 144.31.4.162
-  port: 443
-  udp: true
-  type: vless
-  uuid: cdfcd841-47f1-4002-a235-362538bc6e81
+  uuid: b1b85aa6-8483-4b7e-b77b-8a53a2983b21
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JaP4bhvIMW-l7T0_RkLra59DeBYI6W9XemKa8MyRPSY
-    short-id: 6c6082a2223c1d03
-  servername: utukij.ultra-page.com
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  servername: api.sosnowybrzeg.top
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 177.3.252.240
   port: 8443
   udp: true
   type: vless
-  uuid: 5ea74f77-96e6-447e-9f7a-4d7e6d370d3e
+  uuid: 54269103-6299-4578-bcd2-6e00bf22c66f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -71,7 +44,53 @@ proxies:
     short-id: a1ab5a56bccba12e
   servername: hub.zadonat.net
   client-fingerprint: safari
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 2.27.255.205
+  port: 9443
+  udp: true
+  type: vless
+  uuid: b1913e3d-2d59-425f-be9b-f22b74684424
+  flow: xtls-rprx-vision
+  tls: true
+  servername: stonearchive.makhkets.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
+  server: 177.3.252.155
+  port: 443
+  udp: true
+  type: vless
+  uuid: 019c3410-5bef-4be8-997b-41a80ce2391e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: media-155.cdcult.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
+  server: 144.31.171.20
+  port: 443
+  udp: true
+  type: vless
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
 - name: 🇵🇱 波兰 (Poland) 08 - xiaohe
+  server: 188.130.233.23
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: loravu.karzino-connected.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
   server: 45.198.0.190
   port: 2224
   udp: true
@@ -83,24 +102,24 @@ proxies:
     public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
     short-id: cd
   servername: www.nvidia.com
-  client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
-  server: 151.115.101.137
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
+  server: 151.115.101.142
   port: 443
   udp: true
   type: trojan
-  password: Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v
-  sni: 151.115.101.137
+  password: GpypB9ZZPsMGwZaVaP1wSTrW8d6jRtN1
+  sni: 151.115.101.142
   skip-cert-verify: true
-- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
-  server: 177.3.252.155
-  port: 443
+- name: 🇵🇱 波兰 (Poland) 11 - xiaohe
+  server: 188.130.139.13
+  port: 8506
   udp: true
   type: vless
-  uuid: 6b8c81fc-a8a8-4888-b063-163b35eb93d5
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
   flow: xtls-rprx-vision
   tls: true
-  servername: rn.q1t.fun
+  servername: figuno.karzino-connected.com
   skip-cert-verify: false
   client-fingerprint: firefox
 proxy-groups:
@@ -118,6 +137,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 08 - xiaohe
   - 🇵🇱 波兰 (Poland) 09 - xiaohe
   - 🇵🇱 波兰 (Poland) 10 - xiaohe
+  - 🇵🇱 波兰 (Poland) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -133,5 +153,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 08 - xiaohe
   - 🇵🇱 波兰 (Poland) 09 - xiaohe
   - 🇵🇱 波兰 (Poland) 10 - xiaohe
+  - 🇵🇱 波兰 (Poland) 11 - xiaohe
 rules:
 - MATCH,PROXIES
