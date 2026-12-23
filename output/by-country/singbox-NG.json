@@ -20,25 +20,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "trojan",
-      "tag": "🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "password": "51e239a4-cd00-4a0a-b4db-d9ba72786f2a",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe"
+        "🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe"
       ]
     },
     {
@@ -46,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe"
+        "🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
