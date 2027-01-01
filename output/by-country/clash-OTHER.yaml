@@ -5,16 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: eu02.123450908.xyz
-  port: 2052
+  server: 172.67.133.69
+  port: 443
   udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  type: trojan
+  password: 22705007-a023-4356-a056-19b2817e44f8
+  sni: begof-qua3.shsshbssvsb.workers.dev
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
+    path: /stream/DEVCOP/19b2817e44f8/loc-0?ed=2048
 proxy-groups:
 - name: PROXIES
   type: select
